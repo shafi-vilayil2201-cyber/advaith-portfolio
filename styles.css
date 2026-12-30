@@ -399,34 +399,26 @@ button {
 .hero-portrait-wrap {
   position: relative;
   z-index: 2;
-  inline-size: min(310px, 78dvw);
+  inline-size: min(320px, 80dvw);
   aspect-ratio: 4 / 5;
-  margin-block-start: 0.5rem;
-  border-radius: 26px 26px 0 0;
-  overflow: hidden;
-  box-shadow: 0 24px 60px -30px rgba(17, 17, 17, 0.25);
+  margin-block-start: 0.25rem;
+  background: transparent;
+  overflow: visible;
 }
 
 .hero-portrait {
   inline-size: 100%;
   block-size: 100%;
-  object-fit: cover;
-  object-position: center top;
-  filter: grayscale(100%) contrast(1.04);
-  transition: filter 0.45s ease;
+  object-fit: contain;
+  object-position: center bottom;
+  -webkit-mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+  filter: drop-shadow(0 18px 28px rgba(17, 17, 17, 0.14));
+  transition: transform 0.35s ease;
 }
 
 .hero-portrait-wrap:hover .hero-portrait {
-  filter: grayscale(0%) contrast(1.02);
-}
-
-.hero-portrait-fade {
-  position: absolute;
-  inset-inline: 0;
-  inset-block-end: 0;
-  block-size: 38%;
-  background: linear-gradient(to top, #ffffff 10%, rgba(255, 255, 255, 0) 100%);
-  pointer-events: none;
+  transform: translateY(-3px);
 }
 
 .hero-aside {
@@ -523,8 +515,8 @@ button {
   .hero-portrait-wrap {
     grid-column: 2;
     grid-row: 2;
-    inline-size: 320px;
-    margin-block-start: 0.25rem;
+    inline-size: 350px;
+    margin-block-start: -1.1rem;
   }
 
   .hero-aside-left {
