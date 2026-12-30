@@ -399,11 +399,12 @@ button {
 .hero-portrait-wrap {
   position: relative;
   z-index: 2;
-  inline-size: min(320px, 78dvw);
+  inline-size: min(310px, 78dvw);
   aspect-ratio: 4 / 5;
-  margin-block-start: clamp(-2rem, -4vw, -3.5rem);
+  margin-block-start: 0.5rem;
   border-radius: 26px 26px 0 0;
   overflow: hidden;
+  box-shadow: 0 24px 60px -30px rgba(17, 17, 17, 0.25);
 }
 
 .hero-portrait {
@@ -522,8 +523,8 @@ button {
   .hero-portrait-wrap {
     grid-column: 2;
     grid-row: 2;
-    inline-size: 340px;
-    margin-block-start: -4.25rem;
+    inline-size: 320px;
+    margin-block-start: 0.25rem;
   }
 
   .hero-aside-left {
